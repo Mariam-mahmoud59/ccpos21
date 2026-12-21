@@ -75,3 +75,7 @@ Desktop.ini
 # Local settings
 appsettings.Development.json
 secrets.json
+
+# Logs and dumps
+*.log
+*.zip
